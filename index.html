@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cougs' Deadlock mods</title>
+<style>
+:root { color-scheme: dark }
+* { box-sizing: border-box }
+body { margin: 0; background: #17181d; color: #e9e6df; font: 17px/1.55 Bahnschrift, "Segoe UI", system-ui, sans-serif }
+main { max-width: 1080px; margin: 0 auto; padding: 48px 20px 64px }
+h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 10px }
+h2 { margin: 0 0 6px; font-size: 26px }
+p { margin: 0 0 14px; max-width: 65ch }
+a { color: #e2a24a }
+a:focus-visible { outline: 3px solid #fff; outline-offset: 2px }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px; margin: 32px 0 }
+article { background: #22242b; border-radius: 10px; overflow: hidden }
+article div { padding: 20px }
+img { display: block; width: 100%; height: auto }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 }
+.actions a { padding: 9px 15px; border: 1px solid #6b6455; border-radius: 7px; text-decoration: none; color: #e9e6df }
+.actions a.main { background: #c98a30; border-color: #c98a30; color: #17181d; font-weight: 600 }
+code { background: #22242b; padding: 3px 7px; border-radius: 5px; overflow-wrap: anywhere }
+small { color: #a9a498 }
+</style>
+</head>
+<body>
+<main>
+<h1>Cougs' Deadlock mods</h1>
+<p>Two hero skins for Deadlock. Add them to Deadlock Mod Manager and they show up in your Mods Store.</p>
+<p class="actions"><a class="main" href="deadlock-mod-manager://sources/add?url=https%3A%2F%2Fcougarmingua.github.io%2Fcougs-deadlock-mods%2Fdmm-source.json">Add to Deadlock Mod Manager</a>
+<a href="https://deadlockmods.app/">Get the mod manager</a></p>
+<div class="grid">
+<article>
+<img src="images/jilly.png" alt="Jilly, replaces Billy" width="1280" height="720">
+<div>
+<h2>Jilly</h2>
+<p>Red-haired Billy in an olive jacket and jeans. Replaces Billy's model, portraits, logo and name. Made with help from AI tools. Without the Jabrams mod installed, Abrams' name text will still read Jabrams.</p>
+<p class="actions"><a class="main" href="deadlock-mod-manager://sources/install?url=https%3A%2F%2Fcougarmingua.github.io%2Fcougs-deadlock-mods%2Fdmm-source.json&amp;source=cougs-mods&amp;listing=jilly">Install with DMM</a>
+<a href="files/jilly.vpk" download>Download .vpk</a></p>
+</div>
+</article>
+<article>
+<img src="images/jabrams.png" alt="Jabrams, replaces Abrams" width="1280" height="720">
+<div>
+<h2>Jabrams</h2>
+<p>Red-haired Abrams in an olive trench coat, jeans and glasses. Replaces Abrams' model, portraits, logo and name. Made with help from AI tools. Without the Jilly mod installed, Billy's name text will still read Jilly.</p>
+<p class="actions"><a class="main" href="deadlock-mod-manager://sources/install?url=https%3A%2F%2Fcougarmingua.github.io%2Fcougs-deadlock-mods%2Fdmm-source.json&amp;source=cougs-mods&amp;listing=jabrams">Install with DMM</a>
+<a href="files/jabrams.vpk" download>Download .vpk</a></p>
+</div>
+</article>
+</div>
+<p>To add it by hand, open Settings, Mods, Mod sources in the mod manager, choose Add source and paste this link:</p>
+<p><code>https://cougarmingua.github.io/cougs-deadlock-mods/dmm-source.json</code></p>
+<p><small>Fan-made mods, not affiliated with Valve. Deadlock and its characters belong to Valve.</small></p>
+</main>
+</body>
+</html>

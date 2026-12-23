@@ -1,0 +1,40 @@
+{
+  "id": "jilly",
+  "title": "Jilly",
+  "availability": "available",
+  "isNsfw": false,
+  "author": "Cougs",
+  "hero": "billy",
+  "contentType": "skins",
+  "tags": [
+    "billy",
+    "skin"
+  ],
+  "description": "Red-haired Billy in an olive jacket and jeans. Replaces Billy's model, portraits, logo and name. Made with help from AI tools. Without the Jabrams mod installed, Abrams' name text will still read Jabrams.",
+  "images": [
+    "../images/jilly.png"
+  ],
+  "homepageUrl": "https://cougarmingua.github.io/cougs-deadlock-mods/",
+  "release": {
+    "id": "v1.0.0",
+    "contentRevision": "d24430607c76d170",
+    "version": "1.0.0",
+    "artifacts": [
+      {
+        "id": "jilly-vpk",
+        "filename": "jilly.vpk",
+        "format": "vpk",
+        "download": {
+          "url": "../files/jilly.vpk"
+        },
+        "size": 48793130,
+        "hashes": {
+          "sha256": "d24430607c76d17066db1879ee697a019d09b5a3264af789da284c56c6bfa4bc"
+        }
+      }
+    ],
+    "installation": {
+      "mode": "manual"
+    }
+  }
+}

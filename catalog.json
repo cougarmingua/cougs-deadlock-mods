@@ -1,0 +1,39 @@
+{
+  "snapshotId": "d2443060-e1531034",
+  "items": [
+    {
+      "id": "jilly",
+      "title": "Jilly",
+      "availability": "available",
+      "isNsfw": false,
+      "author": "Cougs",
+      "hero": "billy",
+      "contentType": "skins",
+      "tags": [
+        "billy",
+        "skin"
+      ],
+      "images": [
+        "./images/jilly.png"
+      ],
+      "detailUrl": "./mods/jilly.json"
+    },
+    {
+      "id": "jabrams",
+      "title": "Jabrams",
+      "availability": "available",
+      "isNsfw": false,
+      "author": "Cougs",
+      "hero": "abrams",
+      "contentType": "skins",
+      "tags": [
+        "abrams",
+        "skin"
+      ],
+      "images": [
+        "./images/jabrams.png"
+      ],
+      "detailUrl": "./mods/jabrams.json"
+    }
+  ]
+}
