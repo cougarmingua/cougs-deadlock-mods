@@ -80,8 +80,7 @@ cards = "".join(f"""
 <div>
 <h2>{m['title']}</h2>
 <p>{m['description']}</p>
-<p class="actions"><a class="main" href="deadlock-mod-manager://sources/install?url={SOURCE}&amp;source=cougs-mods&amp;listing={m['id']}">Install with DMM</a>
-<a href="files/{m['id']}.vpk" download>Download .vpk</a></p>
+<p class="actions"><a class="main" href="files/{m['id']}.vpk" download>Download {m['title']}</a></p>
 </div>
 </article>""" for m in MODS)
 write("index.html", f"""<!doctype html>
@@ -108,18 +107,20 @@ img {{ display: block; width: 100%; height: auto }}
 .actions a {{ padding: 9px 15px; border: 1px solid #6b6455; border-radius: 7px; text-decoration: none; color: #e9e6df }}
 .actions a.main {{ background: #c98a30; border-color: #c98a30; color: #17181d; font-weight: 600 }}
 code {{ background: #22242b; padding: 3px 7px; border-radius: 5px; overflow-wrap: anywhere }}
+.after {{ margin-top: 14px }}
 small {{ color: #a9a498 }}
 </style>
 </head>
 <body>
 <main>
 <h1>Cougs' Deadlock mods</h1>
-<p>Two hero skins for Deadlock. Add them to Deadlock Mod Manager and they show up in your Mods Store.</p>
-<p class="actions"><a class="main" href="deadlock-mod-manager://sources/add?url={SOURCE}">Add to Deadlock Mod Manager</a>
-<a href="https://deadlockmods.app/">Get the mod manager</a></p>
+<p>Two hero skins for Deadlock. Download one, then in <a href="https://deadlockmods.app/">Deadlock Mod Manager</a> open Mods Library, choose Add mods, then Add Local Mod, and pick the file.</p>
 <div class="grid">{cards}
 </div>
-<p>To add it by hand, open Settings, Mods, Mod sources in the mod manager, choose Add source and paste this link:</p>
+<h2>Get them in your Mods Store</h2>
+<p>This needs a version of Deadlock Mod Manager newer than 2.3.0. For now that means its nightly test build.</p>
+<p class="actions"><a href="deadlock-mod-manager://sources/add?url={SOURCE}">Add as a mod source</a></p>
+<p class="after">Or open Settings, Mods, Mod sources, choose Add source and paste this link:</p>
 <p><code>{BASE}dmm-source.json</code></p>
 <p><small>Fan-made mods, not affiliated with Valve. Deadlock and its characters belong to Valve.</small></p>
 </main>
@@ -131,13 +132,13 @@ write("README.md", f"""# Cougs' Deadlock mods
 - **Jilly** replaces Billy
 - **Jabrams** replaces Abrams
 
-Add this link in Deadlock Mod Manager under Settings, Mods, Mod sources, Add source:
+Download them from {BASE} and add them in Deadlock Mod Manager with Add mods, Add Local Mod.
+
+With a version newer than 2.3.0 (for now, the nightly build), you can add this link under Settings, Mods, Mod sources instead:
 
 ```
 {BASE}dmm-source.json
 ```
-
-Or download the files from {BASE}
 
 Made with help from AI tools. Fan-made, not affiliated with Valve. Deadlock and its characters belong to Valve.
 """)
