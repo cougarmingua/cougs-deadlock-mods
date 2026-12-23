@@ -1,6 +1,23 @@
 {
-  "snapshotId": "d2443060-e1531034",
+  "snapshotId": "7dd68853-5a4f6a9b-b44bf17f",
   "items": [
+    {
+      "id": "jem",
+      "title": "Jem",
+      "availability": "available",
+      "isNsfw": false,
+      "author": "Cougs",
+      "hero": "rem",
+      "contentType": "skins",
+      "tags": [
+        "rem",
+        "skin"
+      ],
+      "images": [
+        "./images/jem.png"
+      ],
+      "detailUrl": "./mods/jem.json"
+    },
     {
       "id": "jilly",
       "title": "Jilly",

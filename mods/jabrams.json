@@ -10,15 +10,15 @@
     "abrams",
     "skin"
   ],
-  "description": "Red-haired Abrams in an olive trench coat, jeans and glasses. Replaces Abrams' model, portraits, logo and name. Made with help from AI tools. Without the Jilly mod installed, Billy's name text will still read Jilly.",
+  "description": "Red-haired Abrams in an olive trench coat, jeans and glasses. Replaces Abrams' model, portraits, logo and name. Made with help from AI tools. Billy's and Rem's name text will also read Jilly and Jem, even without those mods.",
   "images": [
     "../images/jabrams.png"
   ],
   "homepageUrl": "https://cougarmingua.github.io/cougs-deadlock-mods/",
   "release": {
-    "id": "v1.0.0",
-    "contentRevision": "e1531034d56dbdcf",
-    "version": "1.0.0",
+    "id": "v1.0.1",
+    "contentRevision": "b44bf17f84fb06df",
+    "version": "1.0.1",
     "artifacts": [
       {
         "id": "jabrams-vpk",
@@ -29,7 +29,7 @@
         },
         "size": 58625253,
         "hashes": {
-          "sha256": "e1531034d56dbdcf906f1ca9681d398d46a951da4782c2d9f6c13aa6b4db52c4"
+          "sha256": "b44bf17f84fb06dfab11fc9ac7105c810f9e0520392cb5fce307e99dd19ea40b"
         }
       }
     ],

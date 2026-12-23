@@ -1,5 +1,6 @@
 # Cougs' Deadlock mods
 
+- **Jem** replaces Rem
 - **Jilly** replaces Billy
 - **Jabrams** replaces Abrams
 

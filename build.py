@@ -11,14 +11,19 @@ BASE = f"{ORIGIN}/{REPO}/"
 AI = " Made with help from AI tools."
 MODS = [
     dict(
-        id="jilly", title="Jilly", hero="billy", replaces="Billy", version="1.0.0",
-        description="Red-haired Billy in an olive jacket and jeans. Replaces Billy's model, portraits, logo and name."
-        + AI + " Without the Jabrams mod installed, Abrams' name text will still read Jabrams.",
+        id="jem", title="Jem", hero="rem", replaces="Rem", version="1.0.0",
+        description="Red-haired Rem in olive pajamas and a nightcap, dragging a Rem plushie instead of the pillow. Replaces Rem's model, thrown pillow, portraits, logo and name."
+        + AI + " Abrams' and Billy's name text will also read Jabrams and Jilly, even without those mods.",
     ),
     dict(
-        id="jabrams", title="Jabrams", hero="abrams", replaces="Abrams", version="1.0.0",
+        id="jilly", title="Jilly", hero="billy", replaces="Billy", version="1.0.1",
+        description="Red-haired Billy in an olive jacket and jeans. Replaces Billy's model, portraits, logo and name."
+        + AI + " Abrams' and Rem's name text will also read Jabrams and Jem, even without those mods.",
+    ),
+    dict(
+        id="jabrams", title="Jabrams", hero="abrams", replaces="Abrams", version="1.0.1",
         description="Red-haired Abrams in an olive trench coat, jeans and glasses. Replaces Abrams' model, portraits, logo and name."
-        + AI + " Without the Jilly mod installed, Billy's name text will still read Jilly.",
+        + AI + " Billy's and Rem's name text will also read Jilly and Jem, even without those mods.",
     ),
 ]
 
@@ -37,7 +42,7 @@ write_json("dmm-source.json", {
     "protocolVersion": "1.0",
     "sourceId": "cougs-mods",
     "name": "Cougs' Mods",
-    "description": "Deadlock hero skins by Cougs: Jilly (replaces Billy) and Jabrams (replaces Abrams).",
+    "description": "Deadlock hero skins by Cougs: Jem (replaces Rem), Jilly (replaces Billy) and Jabrams (replaces Abrams).",
     "gameId": "deadlock",
     "homepageUrl": BASE,
     "catalog": {"kind": "static", "indexUrl": "./catalog.json"},
@@ -114,7 +119,7 @@ small {{ color: #a9a498 }}
 <body>
 <main>
 <h1>Cougs' Deadlock mods</h1>
-<p>Two hero skins for Deadlock. Download one, then in <a href="https://deadlockmods.app/">Deadlock Mod Manager</a> open Mods Library, choose Add mods, then Add Local Mod, and pick the file.</p>
+<p>Three hero skins for Deadlock. Download one, then in <a href="https://deadlockmods.app/">Deadlock Mod Manager</a> open Mods Library, choose Add mods, then Add Local Mod, and pick the file.</p>
 <div class="grid">{cards}
 </div>
 <h2>Get them in your Mods Store</h2>
@@ -129,6 +134,7 @@ small {{ color: #a9a498 }}
 """)
 write("README.md", f"""# Cougs' Deadlock mods
 
+- **Jem** replaces Rem
 - **Jilly** replaces Billy
 - **Jabrams** replaces Abrams
 

@@ -1,0 +1,40 @@
+{
+  "id": "jem",
+  "title": "Jem",
+  "availability": "available",
+  "isNsfw": false,
+  "author": "Cougs",
+  "hero": "rem",
+  "contentType": "skins",
+  "tags": [
+    "rem",
+    "skin"
+  ],
+  "description": "Red-haired Rem in olive pajamas and a nightcap, dragging a Rem plushie instead of the pillow. Replaces Rem's model, thrown pillow, portraits, logo and name. Made with help from AI tools. Abrams' and Billy's name text will also read Jabrams and Jilly, even without those mods.",
+  "images": [
+    "../images/jem.png"
+  ],
+  "homepageUrl": "https://cougarmingua.github.io/cougs-deadlock-mods/",
+  "release": {
+    "id": "v1.0.0",
+    "contentRevision": "7dd68853524f9195",
+    "version": "1.0.0",
+    "artifacts": [
+      {
+        "id": "jem-vpk",
+        "filename": "jem.vpk",
+        "format": "vpk",
+        "download": {
+          "url": "../files/jem.vpk"
+        },
+        "size": 57651737,
+        "hashes": {
+          "sha256": "7dd68853524f9195d32da390fb0f433128bd86a6059ba9f2b3f64da39c4e6d43"
+        }
+      }
+    ],
+    "installation": {
+      "mode": "manual"
+    }
+  }
+}
